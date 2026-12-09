@@ -4608,6 +4608,12 @@
       "movie": "Casablanca",
       "posted_at": "2026-12-08T05:47:07.633585+00:00",
       "message_id": 196
+    },
+    {
+      "quote_index": 95,
+      "movie": "Citizen Kane",
+      "posted_at": "2026-12-09T02:54:32.954195+00:00",
+      "message_id": 198
     }
   ],
   "monthly_lists": []
